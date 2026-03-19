@@ -1,0 +1,281 @@
+# Copyright (C) 2026 Erwin
+# This file is distributed under the same license as the Event Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Event Manager 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/event-manager\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-19T15:26:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: event-manager\n"
+
+#. Plugin Name of the plugin
+#: event-manager.php
+msgid "Event Manager"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: event-manager.php
+msgid "PLUGIN SITE HERE"
+msgstr ""
+
+#. Description of the plugin
+#: event-manager.php
+msgid "Custom post type plugin for managing events with RSVP, filtering and REST API support."
+msgstr ""
+
+#. Author of the plugin
+#: event-manager.php
+msgid "Erwin"
+msgstr ""
+
+#. Author URI of the plugin
+#: event-manager.php
+msgid "YOUR SITE HERE"
+msgstr ""
+
+#: includes/class-em-admin.php:24
+msgid "Event Details"
+msgstr ""
+
+#: includes/class-em-admin.php:42
+msgid "Event Date:"
+msgstr ""
+
+#: includes/class-em-admin.php:47
+msgid "Location:"
+msgstr ""
+
+#: includes/class-em-admin.php:92
+msgid "Event Date"
+msgstr ""
+
+#: includes/class-em-admin.php:93
+msgid "Location"
+msgstr ""
+
+#: includes/class-em-cpt.php:18
+#: includes/class-em-cpt.php:28
+#: templates/archive-event.php:8
+msgid "Events"
+msgstr ""
+
+#: includes/class-em-cpt.php:19
+msgid "Event"
+msgstr ""
+
+#: includes/class-em-cpt.php:20
+msgid "Add New Event"
+msgstr ""
+
+#: includes/class-em-cpt.php:21
+msgid "Edit Event"
+msgstr ""
+
+#: includes/class-em-cpt.php:22
+msgid "New Event"
+msgstr ""
+
+#: includes/class-em-cpt.php:23
+msgid "View Event"
+msgstr ""
+
+#: includes/class-em-cpt.php:24
+msgid "Search Events"
+msgstr ""
+
+#: includes/class-em-cpt.php:25
+#: includes/class-em-shortcodes.php:71
+#: templates/archive-event.php:56
+msgid "No events found."
+msgstr ""
+
+#: includes/class-em-cpt.php:26
+msgid "No events found in Trash."
+msgstr ""
+
+#: includes/class-em-cpt.php:27
+msgid "All Events"
+msgstr ""
+
+#: includes/class-em-cpt.php:54
+#: includes/class-em-cpt.php:61
+msgid "Event Types"
+msgstr ""
+
+#: includes/class-em-cpt.php:55
+msgid "Event Type"
+msgstr ""
+
+#: includes/class-em-cpt.php:56
+msgid "Search Event Types"
+msgstr ""
+
+#: includes/class-em-cpt.php:57
+msgid "All Event Types"
+msgstr ""
+
+#: includes/class-em-cpt.php:58
+msgid "Edit Event Type"
+msgstr ""
+
+#: includes/class-em-cpt.php:59
+msgid "Add New Event Type"
+msgstr ""
+
+#: includes/class-em-cpt.php:60
+msgid "New Event Type Name"
+msgstr ""
+
+#: includes/class-em-cpt.php:62
+msgid "No event types found."
+msgstr ""
+
+#: includes/class-em-cpt.php:63
+msgid "No event types"
+msgstr ""
+
+#: includes/class-em-cpt.php:64
+msgid "Event types list navigation"
+msgstr ""
+
+#: includes/class-em-cpt.php:65
+msgid "Event types list"
+msgstr ""
+
+#: includes/class-em-cpt.php:66
+msgid "Back to event types"
+msgstr ""
+
+#: includes/class-em-filters.php:34
+msgid "All Types"
+msgstr ""
+
+#: includes/class-em-filters.php:55
+msgid "Search events..."
+msgstr ""
+
+#: includes/class-em-filters.php:57
+msgid "Filter"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-em-notifications.php:33
+#, php-format
+msgid "New Event: %s"
+msgstr ""
+
+#: includes/class-em-notifications.php:36
+#, php-format
+msgid ""
+"A new event has been published:\n"
+"%1$s\n"
+"\n"
+"View it here: %2$s"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-em-notifications.php:45
+#, php-format
+msgid "Event Updated: %s"
+msgstr ""
+
+#: includes/class-em-notifications.php:48
+#, php-format
+msgid ""
+"An event has been updated:\n"
+"%1$s\n"
+"\n"
+"View it here: %2$s"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-em-notifications.php:57
+#, php-format
+msgid "Event Trashed: %s"
+msgstr ""
+
+#: includes/class-em-notifications.php:60
+#, php-format
+msgid ""
+"An event has been moved to trash:\n"
+"%s"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-em-notifications.php:94
+#, php-format
+msgid "RSVP Confirmed: %s"
+msgstr ""
+
+#: includes/class-em-notifications.php:97
+#, php-format
+msgid ""
+"Hi %1$s,\n"
+"\n"
+"Your attendance for \"%2$s\" has been confirmed.\n"
+"\n"
+"Thank you!"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-em-notifications.php:104
+#, php-format
+msgid "New RSVP for: %s"
+msgstr ""
+
+#: includes/class-em-notifications.php:107
+#, php-format
+msgid "%1$s (%2$s) has RSVP'd for \"%3$s\"."
+msgstr ""
+
+#: includes/class-em-notifications.php:125
+msgid "Thank you! Your RSVP has been confirmed."
+msgstr ""
+
+#: includes/class-em-notifications.php:130
+msgid "RSVP"
+msgstr ""
+
+#. translators: %d: number of confirmed participants
+#: includes/class-em-notifications.php:134
+#, php-format
+msgid "%d participant(s) confirmed"
+msgstr ""
+
+#: includes/class-em-notifications.php:143
+msgid "Your name"
+msgstr ""
+
+#: includes/class-em-notifications.php:146
+msgid "Your email"
+msgstr ""
+
+#: includes/class-em-notifications.php:148
+msgid "Confirm Attendance"
+msgstr ""
+
+#: includes/class-em-rest.php:21
+msgid "Event date (YYYY-MM-DD)"
+msgstr ""
+
+#: includes/class-em-rest.php:31
+msgid "Event location"
+msgstr ""
+
+#: includes/class-em-rest.php:41
+msgid "Event type terms"
+msgstr ""
+
+#: includes/class-em-rest.php:51
+msgid "Number of RSVPs"
+msgstr ""
+
+#: templates/single-event.php:46
+msgid "Back to Events"
+msgstr ""

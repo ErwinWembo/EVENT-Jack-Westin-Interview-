@@ -1,0 +1,149 @@
+.em-single-event,
+.em-archive {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.em-single-title,
+.em-archive-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.em-single-meta,
+.em-card-meta {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.em-meta-date::before { content: "📅 "; }
+.em-meta-location::before { content: "📍 "; }
+.em-meta-types::before { content: "🏷️ "; }
+
+.em-single-content {
+    margin-bottom: 2rem;
+    line-height: 1.7;
+}
+
+.em-back-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.em-back-link:hover {
+    text-decoration: underline;
+}
+
+.em-event-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #fff;
+}
+
+.em-card-title {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+}
+
+.em-card-title a {
+    color: #1d2327;
+    text-decoration: none;
+}
+
+.em-card-title a:hover {
+    color: #0073aa;
+}
+
+.em-card-excerpt {
+    color: #444;
+    line-height: 1.5;
+}
+
+.em-filter-form {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.em-filter-form select,
+.em-filter-form input[type="date"],
+.em-filter-form input[type="text"] {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.em-filter-form button {
+    padding: 0.5rem 1.5rem;
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.em-filter-form button:hover {
+    background: #005a87;
+}
+
+.em-rsvp-section {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #f0f7fc;
+    border-radius: 8px;
+}
+
+.em-rsvp-count {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.em-rsvp-form {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.em-rsvp-form input[type="text"],
+.em-rsvp-form input[type="email"] {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.em-rsvp-form button {
+    padding: 0.5rem 1.5rem;
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.em-rsvp-form button:hover {
+    background: #005a87;
+}
+
+.em-rsvp-success {
+    padding: 0.75rem;
+    background: #d4edda;
+    color: #155724;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
